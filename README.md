@@ -50,7 +50,7 @@ To run QMapShack.AppImage in a newly installed system environment, one library m
 
 ## Download
 
-[Download pre-build QMapShack-x86_64.AppImage from here (688 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.22.0/QMapShack-x86_64.AppImage)
+[Download pre-build QMapShack-x86_64.AppImage from here (644 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.22.0/QMapShack-x86_64.AppImage)
 
 After download change user rights for execution:
 
@@ -114,7 +114,7 @@ Docker also uses Git. To avoid conflicts during the build process, it is recomme
 
 A manually built Qt environment is needed for the building process:
 
-[Download pre-build Qt environment from here (487 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.22.0.development.0/Qt-6.8.3_Ubuntu-22.04.tar.gz)
+[Download pre-build Qt environment from here (487 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.22.0/Qt-6.8.3_Ubuntu-22.04.tar.gz)
 
 ## Build Docker image
 
