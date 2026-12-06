@@ -1,4 +1,4 @@
-# Ubuntu 22.04 for QMS V_1.21.1
+# Ubuntu 22.04 for QMS V_1.22.0
 
 FROM	ubuntu:22.04
 
@@ -8,7 +8,7 @@ LABEL	description="QMapShack.AppImage development build"
 ENV	DEBIAN_FRONTEND=noninteractive
 RUN	apt-get -y update \
 	&& apt-get -y upgrade
-
+	
 # Integration of CMake for latest version
 RUN apt-get -y install ca-certificates gpg wget software-properties-common \
 	&& wget -qO - https://apt.kitware.com/keys/kitware-archive-latest.asc | gpg --dearmor -o /usr/share/keyrings/kitware-archive-keyring.gpg \
@@ -56,7 +56,8 @@ RUN wget https://github.com/OSGeo/gdal/releases/download/v3.13.3/gdal-3.13.3.tar
 	&& cd / \
 	&& rm -rf gdal-3.13.3.tar.gz gdal-3.13.3
 
-# Install Routino 3.4.4
+
+# Install Routino 3.5.0
 # See http://www.routino.org/
 RUN	svn co http://routino.org/svn/trunk routino \
 	&& cd routino \

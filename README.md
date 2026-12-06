@@ -26,14 +26,14 @@ Then, may be you could use a ready to go one-click QMapshack.AppImage executable
 * Qt 6.8.3
 * PROJ 9.8.1
 * GDAL 3.13.2
-* Routino 3.4.4
-* QMapShack V_1.21.1, commit [7b5370b](https://github.com/Maproom/qmapshack/commit/7b5370b8af1c3d05a589770fb28208232a31f343), Update version to 1.21.1
+* Routino 3.5.0
+* QMapShack V_1.22.0, commit [c46ecb7](https://github.com/Maproom/qmapshack/commit/c46ecb7895349001e6ff8f8a86fcdd2e168b293e), Fix: Map, tracks and scale bar disappear when the view reaches across the 180° meridian
 
 ## Tested Linux distributions
 
 * Ubuntu 22.04, 24.04, 26.04
-* Fedora Workstation 43, 44 / Gnome / Wayland
-* openSUSE 15.6, 16.0 / KDE
+* Fedora Workstation 44, 45 / Gnome / Wayland
+* openSUSE 16.0 / KDE
 * Linux Mint 22.3 "Zena" Cinnamon / Xfce / MATE
 
 **Remark for openSUSE 16.0 / KDE**
@@ -50,7 +50,7 @@ To run QMapShack.AppImage in a newly installed system environment, one library m
 
 ## Download
 
-[Download pre-build QMapShack-x86_64.AppImage from here (688 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.21.1/QMapShack-x86_64.AppImage)
+[Download pre-build QMapShack-x86_64.AppImage from here (688 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.22.0/QMapShack-x86_64.AppImage)
 
 After download change user rights for execution:
 
@@ -114,7 +114,7 @@ Docker also uses Git. To avoid conflicts during the build process, it is recomme
 
 A manually built Qt environment is needed for the building process:
 
-[Download pre-build Qt environment from here (487 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.19.0.development.0/Qt-6.8.3_Ubuntu-22.04.tar.gz)
+[Download pre-build Qt environment from here (487 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.22.0.development.0/Qt-6.8.3_Ubuntu-22.04.tar.gz)
 
 ## Build Docker image
 

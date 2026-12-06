@@ -3,6 +3,17 @@ QMapShack.AppImage
 https://github.com/kkarsten62/QMapShack.AppImage
 
 
+Version 1.22.0, 2026-12-06
+
+Bugs fixed and enhancements:
+[33] Provide a release build based on QMS V_1.22.0
+- Latest QMS Commit c46ecb7, 2026-12-04:
+  Fix: Map, tracks and scale bar disappear when the view reaches across the 180° meridian
+- Fedora 43 and openSUSE 15.6 no longer supported
+- Successful initial test for Fedora 45
+- One pre-build based on Ubuntu 22.04 for some Linux distributions
+
+
 Version 1.21.1, 2026-09-07
 
 Bugs fixed and enhancements:
