@@ -3,9 +3,9 @@
 set -e
 
 # Make and install QMapShack
-# Use "git pull <commit|tag|branch>" when compiling for a specific commit
+# Use "git pull when compiling for the latest commit
 cd /qmapshack
-git pull
+#git pull
 cd /build
 make qmapshack -j$(nproc)
 make install DESTDIR=/AppDir
@@ -32,6 +32,9 @@ DEPLOY_CMD="./linuxdeploy-x86_64.AppImage \
 	--appdir AppDir \
 	--custom-apprun=/apprun.sh \
 	--output appimage"
+
+# Change permission for DEPLOY-CMD
+chmod 755 /AppDir/Qt/6.8.3/gcc_64/resources/locales
 
 # Check for OS Ubuntu and add needed libs for Ubuntu
 # if [[ $OS_VERSION == "ubuntu" && $OS_VERSION_ID == "\"22.04\"" ]]; then

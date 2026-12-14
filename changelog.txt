@@ -3,6 +3,16 @@ QMapShack.AppImage
 https://github.com/kkarsten62/QMapShack.AppImage
 
 
+Version 1.23.0, 2026-12-14
+
+Bugs fixed and enhancements:
+[34] Provide a release build based on QMS V_1.23.0
+- Latest QMS Commit e2837f0, 2026-12-09:
+  Update version to 1.23.0
+- Update for openSUSE from 16.0 to 16.1
+- One pre-build based on Ubuntu 22.04 for some Linux distributions
+
+
 Version 1.22.0, 2026-12-06
 
 Bugs fixed and enhancements:

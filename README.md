@@ -27,16 +27,16 @@ Then, may be you could use a ready to go one-click QMapshack.AppImage executable
 * PROJ 9.8.1
 * GDAL 3.13.2
 * Routino 3.5.0
-* QMapShack V_1.22.0, commit [c46ecb7](https://github.com/Maproom/qmapshack/commit/c46ecb7895349001e6ff8f8a86fcdd2e168b293e), Fix: Map, tracks and scale bar disappear when the view reaches across the 180° meridian
+* QMapShack V_1.23.0, commit [e2837f0](https://github.com/Maproom/qmapshack/commit/e2837f0f13aa9afe25b9da3ec8de24e9ae78f93f), Update version to 1.23.0
 
 ## Tested Linux distributions
 
 * Ubuntu 22.04, 24.04, 26.04
 * Fedora Workstation 44, 45 / Gnome / Wayland
-* openSUSE 16.0 / KDE
+* openSUSE 16.1 / KDE
 * Linux Mint 22.3 "Zena" Cinnamon / Xfce / MATE
 
-**Remark for openSUSE 16.0 / KDE**
+**Remark for openSUSE 16.1 / KDE**
 
 To run QMapShack.AppImage in a newly installed system environment, two libraries must be installed:
 
@@ -50,7 +50,7 @@ To run QMapShack.AppImage in a newly installed system environment, one library m
 
 ## Download
 
-[Download pre-build QMapShack-x86_64.AppImage from here (644 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.22.0/QMapShack-x86_64.AppImage)
+[Download pre-build QMapShack-x86_64.AppImage from here (646 MB)](https://github.com/kkarsten62/QMapShack.AppImage/releases/download/V_1.23.0/QMapShack-x86_64.AppImage)
 
 After download change user rights for execution:
 
